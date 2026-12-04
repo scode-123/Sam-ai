@@ -732,7 +732,7 @@ if (question.includes("date") || question.includes("day") || question.includes("
 }
 let reply;
 
-if (question === "hi" || question === "hello" || question.includes("hey")) {
+if (/\b(hi|hello|hey)\b/.test(question)) {
   reply = "Hey! I'm SAM AI! 🤖 What can I help you with today?";
 }
 else if (question.includes("what's up") || question.includes("whats up")) {
